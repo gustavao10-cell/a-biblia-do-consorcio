@@ -1,0 +1,1631 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Bíblia do Consórcio | O Guia Completo para Prospectar, Vender e Escalar</title>
+    <meta name="description" content="Aprenda a prospectar, negociar e fechar mais vendas de consórcio com estratégias práticas, scripts, simulações e inteligência artificial.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --azul-escuro: #0A1628;
+            --azul-medio: #1B2838;
+            --azul-claro: #2C3E50;
+            --dourado: #D4A853;
+            --dourado-claro: #E8C97A;
+            --dourado-escuro: #B8923A;
+            --branco: #FFFFFF;
+            --cinza-claro: #F8F9FA;
+            --cinza-medio: #E9ECEF;
+            --texto: #333333;
+            --texto-claro: #6C757D;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--texto);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ============================================
+           HERO SECTION
+        ============================================ */
+        .hero {
+            background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-medio) 50%, #1a2a4a 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 60px 0;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 800px;
+            height: 800px;
+            background: radial-gradient(circle, rgba(212, 168, 83, 0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero::after {
+            content: '';
+            position: absolute;
+            bottom: -30%;
+            left: -10%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(212, 168, 83, 0.05) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 2;
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(212, 168, 83, 0.15);
+            border: 1px solid var(--dourado);
+            color: var(--dourado);
+            padding: 8px 24px;
+            border-radius: 50px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            animation: fadeInDown 0.8s ease;
+        }
+
+        .hero h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(2rem, 5vw, 3.2rem);
+            font-weight: 800;
+            color: var(--branco);
+            line-height: 1.2;
+            margin-bottom: 24px;
+            animation: fadeInUp 0.8s ease 0.2s both;
+        }
+
+        .hero h1 span {
+            color: var(--dourado);
+            display: inline;
+        }
+
+        .hero-subtitle {
+            font-size: clamp(1rem, 2.5vw, 1.25rem);
+            color: rgba(255, 255, 255, 0.8);
+            max-width: 750px;
+            margin: 0 auto 40px;
+            line-height: 1.7;
+            animation: fadeInUp 0.8s ease 0.4s both;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--dourado) 0%, var(--dourado-escuro) 100%);
+            color: var(--azul-escuro);
+            padding: 18px 48px;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: 800;
+            text-decoration: none;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 30px rgba(212, 168, 83, 0.3);
+            animation: fadeInUp 0.8s ease 0.6s both;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 40px rgba(212, 168, 83, 0.5);
+            background: linear-gradient(135deg, var(--dourado-claro) 0%, var(--dourado) 100%);
+        }
+
+        .cta-button::after {
+            content: ' →';
+            transition: transform 0.3s ease;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+            animation: fadeInUp 0.8s ease 0.8s both;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--dourado);
+        }
+
+        .hero-stat-label {
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.6);
+            margin-top: 4px;
+        }
+
+        /* ============================================
+           SEÇÃO DE PROBLEMAS
+        ============================================ */
+        .problems {
+            padding: 100px 0;
+            background: var(--cinza-claro);
+        }
+
+        .section-title {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 20px;
+            color: var(--azul-escuro);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1.1rem;
+            color: var(--texto-claro);
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+
+        .problems-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 24px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .problem-card {
+            background: var(--branco);
+            padding: 28px 32px;
+            border-radius: 12px;
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .problem-card:hover {
+            transform: translateY(-3px);
+        }
+
+        .problem-icon {
+            width: 40px;
+            height: 40px;
+            min-width: 40px;
+            background: #FEE2E2;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        .problem-text {
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--texto);
+        }
+
+        /* ============================================
+           SEÇÃO DE SOLUÇÃO
+        ============================================ */
+        .solution {
+            padding: 100px 0;
+            background: var(--branco);
+        }
+
+        .solution-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .solution-image {
+            flex: 0 0 350px;
+            max-width: 350px;
+        }
+
+        .solution-image .mockup {
+            width: 100%;
+            height: 450px;
+            background: linear-gradient(135deg, var(--azul-escuro), var(--azul-medio));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 30px 60px rgba(10, 22, 40, 0.3);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .solution-image .mockup::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            border: 2px solid rgba(212, 168, 83, 0.3);
+            border-radius: 16px;
+        }
+
+        .mockup-content {
+            text-align: center;
+            padding: 40px;
+        }
+
+        .mockup-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            color: var(--dourado);
+            margin-bottom: 10px;
+        }
+
+        .mockup-content p {
+            color: rgba(255, 255, 255, 0.7);
+            font-size: 0.9rem;
+        }
+
+        .mockup-content .badge-premium {
+            display: inline-block;
+            margin-top: 20px;
+            background: rgba(212, 168, 83, 0.2);
+            border: 1px solid var(--dourado);
+            color: var(--dourado);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+        }
+
+        .solution-text {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .solution-text h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2rem;
+            font-weight: 800;
+            color: var(--azul-escuro);
+            margin-bottom: 20px;
+        }
+
+        .solution-text h2 span {
+            color: var(--dourado-escuro);
+        }
+
+        .solution-text p {
+            font-size: 1.05rem;
+            color: var(--texto-claro);
+            margin-bottom: 16px;
+            line-height: 1.8;
+        }
+
+        .solution-features {
+            list-style: none;
+            margin-top: 24px;
+        }
+
+        .solution-features li {
+            padding: 10px 0;
+            font-size: 1rem;
+            font-weight: 500;
+            color: var(--texto);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .solution-features li::before {
+            content: '✓';
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 24px;
+            height: 24px;
+            min-width: 24px;
+            background: #D1FAE5;
+            color: #059669;
+            border-radius: 50%;
+            font-size: 0.75rem;
+            font-weight: 700;
+        }
+
+        /* ============================================
+           O QUE VOCÊ VAI APRENDER
+        ============================================ */
+        .learn {
+            padding: 100px 0;
+            background: linear-gradient(180deg, var(--azul-escuro) 0%, var(--azul-medio) 100%);
+        }
+
+        .learn .section-title {
+            color: var(--branco);
+        }
+
+        .learn .section-subtitle {
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .learn-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        .learn-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(212, 168, 83, 0.2);
+            border-radius: 16px;
+            padding: 32px;
+            text-align: center;
+            transition: all 0.3s ease;
+        }
+
+        .learn-card:hover {
+            background: rgba(255, 255, 255, 0.08);
+            border-color: var(--dourado);
+            transform: translateY(-5px);
+        }
+
+        .learn-card-icon {
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--dourado), var(--dourado-escuro));
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 20px;
+            font-size: 1.8rem;
+        }
+
+        .learn-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--branco);
+            margin-bottom: 12px;
+        }
+
+        .learn-card p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.6);
+            line-height: 1.6;
+        }
+
+        /* ============================================
+           MÓDULOS
+        ============================================ */
+        .modules {
+            padding: 100px 0;
+            background: var(--branco);
+        }
+
+        .modules-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .module-item {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            padding: 20px 28px;
+            background: var(--cinza-claro);
+            border-radius: 12px;
+            margin-bottom: 12px;
+            transition: all 0.3s ease;
+            border-left: 4px solid transparent;
+        }
+
+        .module-item:hover {
+            border-left-color: var(--dourado);
+            background: #FFF9E6;
+            transform: translateX(5px);
+        }
+
+        .module-number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.4rem;
+            font-weight: 800;
+            color: var(--dourado-escuro);
+            min-width: 45px;
+        }
+
+        .module-title {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--azul-escuro);
+        }
+
+        /* ============================================
+           BÔNUS
+        ============================================ */
+        .bonus {
+            padding: 100px 0;
+            background: linear-gradient(135deg, #FFF9E6 0%, #FFFDF5 100%);
+        }
+
+        .bonus .section-title span {
+            color: var(--dourado-escuro);
+        }
+
+        .bonus-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .bonus-card {
+            background: var(--branco);
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .bonus-card::before {
+            content: 'BÔNUS';
+            position: absolute;
+            top: 16px;
+            right: -30px;
+            background: var(--dourado);
+            color: var(--azul-escuro);
+            padding: 4px 40px;
+            font-size: 0.7rem;
+            font-weight: 800;
+            letter-spacing: 1px;
+            transform: rotate(45deg);
+        }
+
+        .bonus-card:hover {
+            border-color: var(--dourado);
+            transform: translateY(-5px);
+        }
+
+        .bonus-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--azul-escuro);
+            margin-bottom: 12px;
+        }
+
+        .bonus-card p {
+            font-size: 0.9rem;
+            color: var(--texto-claro);
+            line-height: 1.6;
+        }
+
+        .bonus-value {
+            margin-top: 16px;
+            font-size: 0.85rem;
+            color: var(--dourado-escuro);
+            font-weight: 700;
+        }
+
+        /* ============================================
+           PARA QUEM É
+        ============================================ */
+        .audience {
+            padding: 100px 0;
+            background: var(--cinza-claro);
+        }
+
+        .audience-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .audience-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            padding: 20px 24px;
+            background: var(--branco);
+            border-radius: 12px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.04);
+        }
+
+        .audience-item-icon {
+            width: 48px;
+            height: 48px;
+            min-width: 48px;
+            background: linear-gradient(135deg, var(--azul-escuro), var(--azul-claro));
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.3rem;
+        }
+
+        .audience-item-text {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--azul-escuro);
+        }
+
+        /* ============================================
+           RESULTADOS
+        ============================================ */
+        .results {
+            padding: 100px 0;
+            background: var(--branco);
+        }
+
+        .results-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .result-card {
+            text-align: center;
+            padding: 40px 24px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, var(--azul-escuro), var(--azul-medio));
+            color: var(--branco);
+        }
+
+        .result-card-icon {
+            font-size: 2.5rem;
+            margin-bottom: 16px;
+        }
+
+        .result-card h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.1rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: var(--dourado);
+        }
+
+        .result-card p {
+            font-size: 0.9rem;
+            color: rgba(255, 255, 255, 0.7);
+            line-height: 1.6;
+        }
+
+        /* ============================================
+           GARANTIA
+        ============================================ */
+        .guarantee {
+            padding: 80px 0;
+            background: var(--cinza-claro);
+        }
+
+        .guarantee-box {
+            max-width: 800px;
+            margin: 0 auto;
+            background: var(--branco);
+            border-radius: 20px;
+            padding: 50px;
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border: 2px solid #D1FAE5;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .guarantee-seal {
+            width: 140px;
+            height: 140px;
+            min-width: 140px;
+            background: linear-gradient(135deg, #059669, #047857);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--branco);
+            text-align: center;
+        }
+
+        .guarantee-seal-number {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.5rem;
+            font-weight: 900;
+        }
+
+        .guarantee-seal-text {
+            font-size: 0.7rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .guarantee-content h3 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 1.5rem;
+            font-weight: 800;
+            color: var(--azul-escuro);
+            margin-bottom: 12px;
+        }
+
+        .guarantee-content p {
+            font-size: 1rem;
+            color: var(--texto-claro);
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           FAQ
+        ============================================ */
+        .faq {
+            padding: 100px 0;
+            background: var(--branco);
+        }
+
+        .faq-list {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid var(--cinza-medio);
+            padding: 20px 0;
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            cursor: pointer;
+            gap: 16px;
+        }
+
+        .faq-question h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: var(--azul-escuro);
+        }
+
+        .faq-toggle {
+            width: 32px;
+            height: 32px;
+            min-width: 32px;
+            background: var(--cinza-claro);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--dourado-escuro);
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-toggle {
+            background: var(--dourado);
+            color: var(--azul-escuro);
+            transform: rotate(45deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease, padding 0.4s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 300px;
+            padding-top: 16px;
+        }
+
+        .faq-answer p {
+            font-size: 0.95rem;
+            color: var(--texto-claro);
+            line-height: 1.7;
+        }
+
+        /* ============================================
+           CTA FINAL
+        ============================================ */
+        .cta-final {
+            padding: 100px 0;
+            background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-medio) 50%, #1a2a4a 100%);
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .cta-final::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(ellipse at center, rgba(212, 168, 83, 0.08) 0%, transparent 70%);
+        }
+
+        .cta-final-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .cta-final h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: clamp(1.8rem, 4vw, 2.5rem);
+            font-weight: 800;
+            color: var(--branco);
+            margin-bottom: 20px;
+        }
+
+        .cta-final h2 span {
+            color: var(--dourado);
+        }
+
+        .cta-final p {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 600px;
+            margin: 0 auto 40px;
+        }
+
+        .price-box {
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid rgba(212, 168, 83, 0.3);
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 500px;
+            margin: 0 auto 40px;
+        }
+
+        .price-old {
+            font-size: 1.1rem;
+            color: rgba(255, 255, 255, 0.5);
+            text-decoration: line-through;
+        }
+
+        .price-current {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3.5rem;
+            font-weight: 900;
+            color: var(--dourado);
+            margin: 10px 0;
+        }
+
+        .price-current small {
+            font-size: 1.5rem;
+            vertical-align: super;
+        }
+
+        .price-installment {
+            font-size: 1rem;
+            color: rgba(255, 255, 255, 0.7);
+        }
+
+        .urgency-bar {
+            background: rgba(212, 168, 83, 0.15);
+            border: 1px solid rgba(212, 168, 83, 0.3);
+            border-radius: 8px;
+            padding: 12px 24px;
+            display: inline-block;
+            margin-top: 30px;
+            color: var(--dourado);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        /* ============================================
+           FOOTER
+        ============================================ */
+        .footer {
+            padding: 30px 0;
+            background: #050D18;
+            text-align: center;
+        }
+
+        .footer p {
+            font-size: 0.8rem;
+            color: rgba(255, 255, 255, 0.4);
+        }
+
+        /* ============================================
+           FLOATING CTA (Mobile)
+        ============================================ */
+        .floating-cta {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: var(--azul-escuro);
+            padding: 12px 20px;
+            z-index: 1000;
+            display: none;
+            border-top: 2px solid var(--dourado);
+            box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .floating-cta a {
+            display: block;
+            background: linear-gradient(135deg, var(--dourado) 0%, var(--dourado-escuro) 100%);
+            color: var(--azul-escuro);
+            padding: 14px;
+            border-radius: 8px;
+            font-size: 0.95rem;
+            font-weight: 800;
+            text-decoration: none;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* ============================================
+           ANIMATIONS
+        ============================================ */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ============================================
+           RESPONSIVE
+        ============================================ */
+        @media (max-width: 768px) {
+            .hero {
+                padding: 40px 0;
+            }
+
+            .hero-stats {
+                gap: 20px;
+            }
+
+            .hero-stat-number {
+                font-size: 1.5rem;
+            }
+
+            .solution-wrapper {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .solution-image {
+                flex: none;
+                max-width: 280px;
+            }
+
+            .solution-image .mockup {
+                height: 350px;
+            }
+
+            .guarantee-box {
+                flex-direction: column;
+                text-align: center;
+                padding: 30px;
+            }
+
+            .price-current {
+                font-size: 2.5rem;
+            }
+
+            .floating-cta {
+                display: block;
+            }
+
+            .modules-list {
+                padding: 0 10px;
+            }
+
+            .module-item {
+                padding: 16px 20px;
+            }
+
+            .bonus-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .cta-button {
+                padding: 16px 36px;
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 1.6rem;
+            }
+
+            .section-title {
+                font-size: 1.5rem;
+            }
+
+            .problems-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .learn-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .results-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ============================================
+         HERO SECTION
+    ============================================ -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Edição Premium 2026</span>
+                <h1>Aprenda a Prospectar, Negociar e <span>Fechar Mais Vendas de Consórcio</span> Mesmo que Você Esteja Começando do Zero</h1>
+                <p class="hero-subtitle">Um treinamento completo que reúne estratégias práticas, scripts prontos, simulações financeiras, inteligência artificial e técnicas utilizadas por consultores que faturam mais de R$ 30.000 por mês.</p>
+                <a href="https://pay.kiwify.com.br/7G2cepi" class="cta-button">QUERO ACESSAR AGORA</a>
+                <div class="hero-stats">
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">200+</div>
+                        <div class="hero-stat-label">Páginas de Conteúdo</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">200+</div>
+                        <div class="hero-stat-label">Scripts Prontos</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">100</div>
+                        <div class="hero-stat-label">Objeções Quebradas</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="hero-stat-number">200</div>
+                        <div class="hero-stat-label">Prompts de IA</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO DE PROBLEMAS
+    ============================================ -->
+    <section class="problems">
+        <div class="container">
+            <h2 class="section-title reveal">Você se identifica com alguma dessas situações?</h2>
+            <p class="section-subtitle reveal">Se pelo menos uma dessas dores faz parte da sua realidade, este material foi feito para você.</p>
+            <div class="problems-grid">
+                <div class="problem-card reveal">
+                    <div class="problem-icon">😰</div>
+                    <div class="problem-text">Não consegue encontrar clientes qualificados para consórcio</div>
+                </div>
+                <div class="problem-card reveal">
+                    <div class="problem-icon">😶</div>
+                    <div class="problem-text">Não sabe como abordar um prospect sem parecer "vendedor chato"</div>
+                </div>
+                <div class="problem-card reveal">
+                    <div class="problem-icon">🚫</div>
+                    <div class="problem-text">Recebe muitas objeções e não sabe como quebrá-las</div>
+                </div>
+                <div class="problem-card reveal">
+                    <div class="problem-icon">❓</div>
+                    <div class="problem-text">Não entende como funciona o lance embutido e perde vendas</div>
+                </div>
+                <div class="problem-card reveal">
+                    <div class="problem-icon">📉</div>
+                    <div class="problem-text">Não consegue fechar vendas com consistência</div>
+                </div>
+                <div class="problem-card reveal">
+                    <div class="problem-icon">🎯</div>
+                    <div class="problem-text">Não tem previsibilidade de resultados e renda instável</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         SEÇÃO DE SOLUÇÃO
+    ============================================ -->
+    <section class="solution">
+        <div class="container">
+            <div class="solution-wrapper reveal">
+                <div class="solution-image">
+                    <div class="mockup">
+                        <div class="mockup-content">
+                            <h3>A Bíblia do<br>Consórcio</h3>
+                            <p>O Guia Completo para Prospectar, Vender e Escalar seus Resultados</p>
+                            <span class="badge-premium">EDIÇÃO PREMIUM</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="solution-text">
+                    <h2>A solução completa para <span>dominar o mercado</span> de consórcios</h2>
+                    <p>A Bíblia do Consórcio é o treinamento mais completo do Brasil para quem quer viver de consórcio com alta performance. Não é um simples eBook. É um arsenal de vendas com mais de 200+ páginas de conteúdo prático, testado e validado por consultores que faturam 6 dígitos por mês.</p>
+                    <p>Aqui você encontra tudo o que precisa para sair do zero e se tornar um consultor de elite:</p>
+                    <ul class="solution-features">
+                        <li>Estratégias comprovadas de prospecção ativa e passiva</li>
+                        <li>Scripts prontos para WhatsApp, ligação, e-mail e LinkedIn</li>
+                        <li>Técnicas avançadas de fechamento e quebra de objeções</li>
+                        <li>Simulações financeiras e estudos de caso reais</li>
+                        <li>Inteligência Artificial aplicada à venda de consórcios</li>
+                        <li>Plano de ação completo de 90 dias para resultados</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         O QUE VOCÊ VAI APRENDER
+    ============================================ -->
+    <section class="learn">
+        <div class="container">
+            <h2 class="section-title reveal">O que você vai dominar com este material</h2>
+            <p class="section-subtitle reveal">Cada módulo foi projetado para transformar você em um consultor de alta performance</p>
+            <div class="learn-grid">
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">🎯</div>
+                    <h3>Prospecção Estratégica</h3>
+                    <p>Aprenda a encontrar clientes qualificados todos os dias usando canais online e offline</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">📱</div>
+                    <h3>WhatsApp de Alta Conversão</h3>
+                    <p>100+ scripts prontos para transformar conversas em reuniões agendadas</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">🤝</div>
+                    <h3>Fechamento Profissional</h3>
+                    <p>Técnicas de SPIN Selling e Frame Control adaptadas para consórcio</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">💬</div>
+                    <h3>100 Objeções Quebradas</h3>
+                    <p>Método ACA para transformar qualquer "não" em oportunidade de venda</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">🔑</div>
+                    <h3>Lance Embutido</h3>
+                    <p>Domine a ferramenta mais poderosa de alavancagem patrimonial do consórcio</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">🏠</div>
+                    <h3>Construção de Patrimônio</h3>
+                    <p>Ensine seus clientes a construir riqueza usando consórcio como engenharia financeira</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">🤖</div>
+                    <h3>IA Aplicada ao Consórcio</h3>
+                    <p>200 prompts prontos para ChatGPT, Claude e Manus que automatizam sua operação</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">📊</div>
+                    <h3>CRM e Pipeline</h3>
+                    <p>Estruture sua operação comercial com gestão profissional de leads e métricas</p>
+                </div>
+                <div class="learn-card reveal">
+                    <div class="learn-card-icon">📈</div>
+                    <h3>Funil de Vendas Completo</h3>
+                    <p>Do tráfego ao fechamento: monte seu funil previsível de resultados</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         MÓDULOS DO MATERIAL
+    ============================================ -->
+    <section class="modules">
+        <div class="container">
+            <h2 class="section-title reveal">Conteúdo Completo do Material</h2>
+            <p class="section-subtitle reveal">20 capítulos + 4 capítulos especiais + apêndices operacionais</p>
+            <div class="modules-list">
+                <div class="module-item reveal"><span class="module-number">01</span><span class="module-title">Fundamentos do Consórcio — A Engenharia da Poupança Coletiva</span></div>
+                <div class="module-item reveal"><span class="module-number">02</span><span class="module-title">O Mercado em Números — Dados Atualizados 2026</span></div>
+                <div class="module-item reveal"><span class="module-number">03</span><span class="module-title">Perfil dos 8 Tipos de Clientes e Como Vender para Cada Um</span></div>
+                <div class="module-item reveal"><span class="module-number">04</span><span class="module-title">A Máquina de Prospecção — Canais Online e Offline</span></div>
+                <div class="module-item reveal"><span class="module-number">05</span><span class="module-title">Psicologia de Vendas — Gatilhos Mentais e Persuasão</span></div>
+                <div class="module-item reveal"><span class="module-number">06</span><span class="module-title">Scripts de WhatsApp — 100+ Mensagens de Alta Conversão</span></div>
+                <div class="module-item reveal"><span class="module-number">07</span><span class="module-title">Scripts de E-mail — Templates Profissionais B2B e B2C</span></div>
+                <div class="module-item reveal"><span class="module-number">08</span><span class="module-title">Abordagem Consultiva — SPIN Selling para Consórcio</span></div>
+                <div class="module-item reveal"><span class="module-number">09</span><span class="module-title">Apresentação com Maestria — Estrutura de Reunião</span></div>
+                <div class="module-item reveal"><span class="module-number">10</span><span class="module-title">100 Objeções Clássicas com Quebras Profissionais</span></div>
+                <div class="module-item reveal"><span class="module-number">11</span><span class="module-title">Lance Embutido — A Arma Secreta da Alavancagem</span></div>
+                <div class="module-item reveal"><span class="module-number">12</span><span class="module-title">Matemática do Consórcio Descomplicada</span></div>
+                <div class="module-item reveal"><span class="module-number">13</span><span class="module-title">19 Estudos de Caso Reais e Simulações Práticas</span></div>
+                <div class="module-item reveal"><span class="module-number">14</span><span class="module-title">Estratégias Avançadas — FGTS, Holding e Alavancagem</span></div>
+                <div class="module-item reveal"><span class="module-number">15</span><span class="module-title">Funil de Vendas Completo com Métricas e KPIs</span></div>
+                <div class="module-item reveal"><span class="module-number">16</span><span class="module-title">Pós-Venda e Fábrica de Indicações</span></div>
+                <div class="module-item reveal"><span class="module-number">17</span><span class="module-title">Marca Pessoal e Marketing Digital para Consultores</span></div>
+                <div class="module-item reveal"><span class="module-number">18</span><span class="module-title">Inteligência Artificial e Automações — 200 Prompts</span></div>
+                <div class="module-item reveal"><span class="module-number">19</span><span class="module-title">Os 30 Maiores Erros que Destroem suas Vendas</span></div>
+                <div class="module-item reveal"><span class="module-number">20</span><span class="module-title">Plano de Ação de 90 Dias — Do Zero ao Resultado</span></div>
+                <div class="module-item reveal"><span class="module-number">E1</span><span class="module-title">Construção de Patrimônio com Consórcio</span></div>
+                <div class="module-item reveal"><span class="module-number">E2</span><span class="module-title">De R$ 5.000 a R$ 50.000/mês — Plano de Carreira</span></div>
+                <div class="module-item reveal"><span class="module-number">E3</span><span class="module-title">Estruturação de Operação Comercial e Equipe</span></div>
+                <div class="module-item reveal"><span class="module-number">E4</span><span class="module-title">Prospecção B2B — Vendendo para Empresas e Frotas</span></div>
+            </div>
+            <div style="text-align: center; margin-top: 40px;" class="reveal">
+                <a href="https://pay.kiwify.com.br/7G2cepi" class="cta-button">QUERO ACESSAR TODO O CONTEÚDO</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         BÔNUS
+    ============================================ -->
+    <section class="bonus">
+        <div class="container">
+            <h2 class="section-title reveal">O que vem <span>Incluido</span> no Produto</h2>
+            <p class="section-subtitle reveal">Tudo isso está INCLUIDO no preço de R$ 67,90 — Sem custos adicionais</p>
+            <div class="bonus-grid">
+                <div class="bonus-card reveal">
+                    <h3>100 Mensagens Prontas para WhatsApp</h3>
+                    <p>Scripts testados e validados para cada etapa do funil: abordagem, nutrição, agendamento e fechamento.</p>
+                    <div class="bonus-value">✅ Incluido</div>
+                </div>
+                <div class="bonus-card reveal">
+                    <h3>Estrutura Completa de CRM</h3>
+                    <p>Modelo pronto de pipeline com etapas, métricas e automações para gestão profissional de leads.</p>
+                    <div class="bonus-value">✅ Incluido</div>
+                </div>
+                <div class="bonus-card reveal">
+                    <h3>Planilha de Controle Financeiro</h3>
+                    <p>Controle comissões, metas, indicadores e projeção de faturamento mensal e anual.</p>
+                    <div class="bonus-value">✅ Incluido</div>
+                </div>
+                <div class="bonus-card reveal">
+                    <h3>Roteiros de Ligação e Reunião</h3>
+                    <p>Scripts completos para ligações de prospecção, follow-up e reuniões de apresentação.</p>
+                    <div class="bonus-value">✅ Incluido</div>
+                </div>
+                <div class="bonus-card reveal">
+                    <h3>200 Prompts de IA Prontos</h3>
+                    <p>Prompts otimizados para ChatGPT, Claude e Manus que automatizam 80% da sua operação.</p>
+                    <div class="bonus-value">✅ Incluido</div>
+                </div>
+                <div class="bonus-card reveal">
+                    <h3>Checklist de Fechamento</h3>
+                    <p>Passo a passo operacional para nunca mais perder uma venda por falta de processo.</p>
+                    <div class="bonus-value">✅ Incluido</div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;" class="reveal">
+                <p style="font-size: 1.2rem; font-weight: 700; color: var(--azul-escuro);">Valor total se comprado separadamente: <span style="text-decoration: line-through; color: var(--texto-claro);">R$ 882,00</span></p>
+                <p style="font-size: 1.4rem; font-weight: 800; color: var(--dourado); margin-top: 8px;">🎁 Tudo incluido por apenas R$ 67,90</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         PARA QUEM É
+    ============================================ -->
+    <section class="audience">
+        <div class="container">
+            <h2 class="section-title reveal">Para quem é este material?</h2>
+            <p class="section-subtitle reveal">Se você se encaixa em pelo menos um desses perfis, este treinamento vai transformar seus resultados</p>
+            <div class="audience-grid">
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">🆕</div>
+                    <div class="audience-item-text">Iniciantes que querem atuar com consórcios</div>
+                </div>
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">🏠</div>
+                    <div class="audience-item-text">Corretores de imóveis que querem diversificar</div>
+                </div>
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">🚗</div>
+                    <div class="audience-item-text">Vendedores de veículos buscando nova renda</div>
+                </div>
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">💼</div>
+                    <div class="audience-item-text">Consultores financeiros e de investimentos</div>
+                </div>
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">📋</div>
+                    <div class="audience-item-text">Representantes comerciais em transição</div>
+                </div>
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">💰</div>
+                    <div class="audience-item-text">Profissionais que desejam gerar renda extra</div>
+                </div>
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">📈</div>
+                    <div class="audience-item-text">Consultores de consórcio que querem vender mais</div>
+                </div>
+                <div class="audience-item reveal">
+                    <div class="audience-item-icon">👥</div>
+                    <div class="audience-item-text">Líderes que querem treinar suas equipes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         RESULTADOS
+    ============================================ -->
+    <section class="results">
+        <div class="container">
+            <h2 class="section-title reveal">Resultados que você pode alcançar</h2>
+            <p class="section-subtitle reveal">Consultores que aplicam este método relatam resultados expressivos já nas primeiras semanas</p>
+            <div class="results-grid">
+                <div class="result-card reveal">
+                    <div class="result-card-icon">🚀</div>
+                    <h3>Primeiras Vendas em 30 Dias</h3>
+                    <p>Com o plano de ação de 90 dias, você fecha suas primeiras vendas já no primeiro mês de aplicação</p>
+                </div>
+                <div class="result-card reveal">
+                    <div class="result-card-icon">🔄</div>
+                    <h3>Indicações Constantes</h3>
+                    <p>O sistema de pós-venda gera um fluxo contínuo de leads pré-qualificados sem investimento em tráfego</p>
+                </div>
+                <div class="result-card reveal">
+                    <div class="result-card-icon">💎</div>
+                    <h3>Comissões de R$ 5k a R$ 50k/mês</h3>
+                    <p>Escale seus resultados com técnicas avançadas de B2B, frotas e consórcios de alto valor</p>
+                </div>
+                <div class="result-card reveal">
+                    <div class="result-card-icon">⚙️</div>
+                    <h3>Organização Comercial Total</h3>
+                    <p>CRM estruturado, métricas claras e processos definidos para resultados previsíveis</p>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;" class="reveal">
+                <a href="https://pay.kiwify.com.br/7G2cepi" class="cta-button">QUERO ESSES RESULTADOS</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         GARANTIA
+    ============================================ -->
+    <section class="guarantee">
+        <div class="container">
+            <div class="guarantee-box reveal">
+                <div class="guarantee-seal">
+                    <div class="guarantee-seal-number">7</div>
+                    <div class="guarantee-seal-text">Dias de<br>Garantia</div>
+                </div>
+                <div class="guarantee-content">
+                    <h3>Garantia Incondicional de 7 Dias</h3>
+                    <p>Se por qualquer motivo você sentir que o material não atende suas expectativas, basta solicitar o reembolso em até 7 dias após a compra. Devolvemos 100% do seu investimento, sem perguntas e sem burocracia. O risco é todo nosso.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FAQ
+    ============================================ -->
+    <section class="faq">
+        <div class="container">
+            <h2 class="section-title reveal">Perguntas Frequentes</h2>
+            <p class="section-subtitle reveal">Tire suas dúvidas antes de garantir seu acesso</p>
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Preciso ter experiência com consórcios para aproveitar o material?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não. O material foi desenvolvido para atender desde iniciantes absolutos até profissionais experientes. Os capítulos iniciais cobrem todos os fundamentos, e os capítulos avançados trazem estratégias de alto nível para quem já atua no mercado.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>O material é digital ou físico?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>É 100% digital em formato PDF. Você recebe acesso imediato após a confirmação do pagamento e pode ler no celular, tablet, computador ou imprimir se preferir.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Os scripts de WhatsApp realmente funcionam?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. Todos os scripts foram testados e validados por consultores ativos no mercado. São mensagens que geram respostas e agendam reuniões. Você recebe mais de 100 variações para diferentes situações e perfis de clientes.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Serve para qualquer administradora de consórcio?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. As estratégias, técnicas e scripts são universais e funcionam independentemente da administradora que você represente. O método é sobre vender consórcio de forma profissional, não sobre um produto específico.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Quanto tempo leva para ver resultados?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Depende da sua dedicação. Consultores que seguem o plano de ação de 90 dias relatam as primeiras vendas entre 15 e 30 dias. O material inclui um cronograma diário para acelerar seus resultados.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>O que é o lance embutido e por que é tão importante?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>O lance embutido é uma estratégia que permite ao cliente usar parte do próprio crédito como lance para antecipar a contemplação, sem tirar dinheiro do bolso. É a ferramenta mais poderosa de conversão no consórcio, e dedicamos um capítulo inteiro para você dominá-la.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Os prompts de IA funcionam em qualquer ferramenta?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Os 200 prompts foram otimizados para ChatGPT, Claude e Manus, mas podem ser adaptados para qualquer ferramenta de IA. Eles cobrem desde criação de conteúdo até análise de dados e automação de tarefas.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Posso usar o material para treinar minha equipe?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim! Muitos gestores utilizam A Bíblia do Consórcio como material de treinamento para suas equipes. O conteúdo é estruturado de forma didática e progressiva, ideal para capacitação profissional.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Como funciona a garantia de 7 dias?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>É simples: se em até 7 dias após a compra você não estiver satisfeito por qualquer motivo, basta solicitar o reembolso e devolvemos 100% do valor investido. Sem perguntas, sem burocracia.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>O material aborda consórcio de imóveis, veículos ou ambos?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Ambos e muito mais. O material cobre consórcio de imóveis, automóveis, motos, caminhões, máquinas pesadas e até serviços. Cada segmento tem estudos de caso específicos e estratégias dedicadas.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Preciso investir em tráfego pago para aplicar as estratégias?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Não necessariamente. O material ensina tanto estratégias orgânicas (WhatsApp, indicações, parcerias, LinkedIn) quanto pagas (Google Ads, Meta Ads). Você pode começar sem investir em tráfego e escalar quando tiver resultados.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Qual a diferença deste material para cursos online?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>A Bíblia do Consórcio é um material de consulta permanente. Diferente de cursos em vídeo que você assiste uma vez e esquece, este é um guia que você consulta diariamente antes de cada ligação, reunião ou negociação. É seu manual de campo.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>O conteúdo está atualizado?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. Esta é a Edição Premium 2026, com dados atualizados do mercado brasileiro de consórcios (5,16 milhões de adesões, R$ 500 bilhões em créditos comercializados) e estratégias modernas incluindo IA e automações.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Recebo atualizações futuras?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. Compradores da edição atual recebem acesso às atualizações futuras sem custo adicional. O mercado evolui e o material acompanha.</p>
+                    </div>
+                </div>
+                <div class="faq-item reveal">
+                    <div class="faq-question">
+                        <h3>Posso acessar pelo celular?</h3>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sim. O PDF é otimizado para leitura em qualquer dispositivo: celular, tablet ou computador. Você pode levar seu material de consulta para qualquer lugar.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         CTA FINAL
+    ============================================ -->
+    <section class="cta-final">
+        <div class="container">
+            <div class="cta-final-content reveal">
+                <h2>Está pronto para <span>transformar</span> seus resultados com consórcio?</h2>
+                <p>Junte-se aos consultores que já estão aplicando este método e faturando acima da média do mercado.</p>
+                <div class="price-box">
+                    <div class="price-old">De R$ 497,00</div>
+                    <div class="price-current"><small>R$</small> 67<small>,90</small></div>
+                    <div class="price-installment">ou 3x de R$ 22,63 no cartão</div>
+                </div>
+                <a href="https://pay.kiwify.com.br/7G2cepi" class="cta-button">GARANTIR MEU ACESSO AGORA</a>
+                <div class="urgency-bar">
+                    ⚡ Preço promocional por tempo limitado — Pode aumentar a qualquer momento
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+         FOOTER
+    ============================================ -->
+    <footer class="footer">
+        <div class="container">
+            <p>A Bíblia do Consórcio — Todos os direitos reservados © 2026</p>
+            <p style="margin-top: 8px;">Este produto não garante a obtenção de resultados. Qualquer referência ao desempenho não é uma garantia de resultado futuro.</p>
+        </div>
+    </footer>
+
+    <!-- ============================================
+         FLOATING CTA (Mobile)
+    ============================================ -->
+    <div class="floating-cta">
+        <a href="https://pay.kiwify.com.br/7G2cepi">GARANTIR MEU ACESSO →</a>
+    </div>
+
+    <!-- ============================================
+         JAVASCRIPT
+    ============================================ -->
+    <script>
+        // Scroll Reveal Animation
+        const reveals = document.querySelectorAll('.reveal');
+        
+        function revealOnScroll() {
+            reveals.forEach(el => {
+                const windowHeight = window.innerHeight;
+                const elementTop = el.getBoundingClientRect().top;
+                const elementVisible = 100;
+                
+                if (elementTop < windowHeight - elementVisible) {
+                    el.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', revealOnScroll);
+        window.addEventListener('load', revealOnScroll);
+
+        // FAQ Accordion
+        const faqItems = document.querySelectorAll('.faq-item');
+        
+        faqItems.forEach(item => {
+            const question = item.querySelector('.faq-question');
+            question.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                
+                // Close all
+                faqItems.forEach(i => i.classList.remove('active'));
+                
+                // Open clicked (if wasn't active)
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+
+        // Floating CTA visibility
+        const floatingCta = document.querySelector('.floating-cta');
+        const heroSection = document.querySelector('.hero');
+        
+        function toggleFloatingCta() {
+            if (window.innerWidth <= 768) {
+                const heroBottom = heroSection.getBoundingClientRect().bottom;
+                if (heroBottom < 0) {
+                    floatingCta.style.display = 'block';
+                } else {
+                    floatingCta.style.display = 'none';
+                }
+            }
+        }
+
+        window.addEventListener('scroll', toggleFloatingCta);
+        window.addEventListener('resize', toggleFloatingCta);
+
+        // Smooth scroll for all CTA buttons (prevent default only if needed)
+        document.querySelectorAll('a[href^="https://pay.kiwify"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Track click event (placeholder for analytics)
+                if (typeof gtag !== 'undefined') {
+                    gtag('event', 'click', {
+                        'event_category': 'CTA',
+                        'event_label': this.textContent.trim()
+                    });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
